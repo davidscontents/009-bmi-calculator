@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #41A67E;
+    color: #E5C95F;
+}
+
+.container {
+    width: 300px;
+    height: 460px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    background-color: #1055C9;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px 1px #05339C;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+#bmi-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: space-evenly;
+}
+
+label {
+    font-size: 1.1rem;
+}
+
+input {
+    width: 220px;
+    height: 40px;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.submit-btn {
+    padding: 10px 20px;
+    border-style: none;
+    border-radius: 3px;
+    font-size: 1.2rem;
+    align-self: center;
+    background-color: #41A67E;
+    color: #E5C95F;
+}
+
+.submit-btn:active {
+    color: #05339C;
+    box-shadow: 2px 2px 2px 1px #05339C;;
+}
+
+.result {
+    font-size: 1.1rem;
+    line-height: 2.4rem;
+    width: 220px;
+    height: 80px;
+    padding-left: 5px;
+    background-color: white;
+    color: #05339C;
+}
+
+.error {
+    color: orangered;
+}
